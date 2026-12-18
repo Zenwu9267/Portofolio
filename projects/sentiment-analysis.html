@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analisis Sentimen Berbasis Aspek (IndoBERT) — Detail Proyek | Alif Nafiantoro</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230a0e1a%22/><text x=%2250%22 y=%2266%22 font-size=%2255%22 font-family=%22monospace%22 fill=%22%233B82F6%22 text-anchor=%22middle%22>A</text></svg>">
+<meta name="description" content="Skripsi analisis sentimen berbasis aspek terhadap Kementerian Keuangan pada media sosial X menggunakan LDA dan IndoBERT.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<div class="bg-field"></div>
+<div class="bg-grid"></div>
+
+<header class="navbar scrolled">
+  <div class="nav-inner">
+    <a href="../index.html#home" class="nav-logo"><span class="dot"></span>alif.dev</a>
+    <a href="../index.html#projects" class="btn btn-secondary btn-sm">
+      <i data-lucide="arrow-left" style="width:15px;height:15px;"></i> Kembali ke Beranda
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="pd-hero">
+    <div class="pd-breadcrumb">
+      <a href="../index.html">Beranda</a> <i data-lucide="chevron-right" style="width:13px;height:13px;"></i> <a href="../index.html#projects">Proyek</a> <i data-lucide="chevron-right" style="width:13px;height:13px;"></i> <span style="color:var(--text-secondary)">Analisis Sentimen IndoBERT</span>
+    </div>
+    <div class="pd-meta-row"><span class="tag">AI · NLP</span><span class="tag">Skripsi (Tugas Akhir)</span><span class="tag">2025–2026</span></div>
+    <h1 class="pd-title">Analisis Sentimen Berbasis Aspek terhadap Kementerian Keuangan pada Media Sosial X</h1>
+    <p class="pd-tagline">Skripsi yang membaca ribuan tweet tentang Kementerian Keuangan, mengelompokkannya per topik, lalu menilai apakah opininya positif, negatif, atau netral dengan model AI.</p>
+    <div class="pd-banner glass"><i data-lucide="brain-circuit" style="width:64px;height:64px;color:var(--accent-bright);position:relative;z-index:2;"></i><img class="cover" src="../assets/projects/sentimen-cover.jpg" alt="Tampilan proyek"></div>
+  </section>
+
+  <div class="pd-body">
+    <div class="pd-section"><h2><span class="num">01</span> Ringkasan Singkat</h2>
+      <div class="pd-brief"><div class="pd-brief-item"><span>Masalah</span><p>Ribuan komentar publik di media sosial tidak mungkin dibaca satu per satu, dan sulit diketahui topik mana yang dipuji atau dikritik.</p></div><div class="pd-brief-item"><span>Solusi</span><p>Program membaca 18.241 tweet, mengelompokkannya ke 5 topik (aspek), lalu menilai tiap tweet positif, negatif, atau netral dengan model AI bernama IndoBERT.</p></div><div class="pd-brief-item"><span>Peran saya</span><p>Mengerjakan sendiri seluruh tahap: mengumpulkan dan membersihkan data, melatih model, sampai menguji dan menulis laporan.</p></div><div class="pd-brief-item"><span>Hasil</span><p>Model benar menebak sentimen pada sekitar 81 dari 100 tweet uji (akurasi 81,2%) pada konfigurasi terbaik. Aspek APBN paling banyak dikritik (34,6% negatif), sedangkan Stabilitas Makro paling banyak mendapat sentimen positif (74,6%).</p></div></div>
+      <h3 class="pd-sub">Kemampuan yang ditunjukkan proyek ini</h3>
+      <div class="pd-stack"><span class="stack-chip">Pengolahan data</span><span class="stack-chip">Machine learning &amp; NLP</span><span class="stack-chip">Analisis hasil secara kritis</span><span class="stack-chip">Penelitian mandiri</span><span class="stack-chip">Python</span></div>
+    </div>
+    <div class="pd-section"><h2><span class="num">02</span> Gambaran Umum &amp; Tujuan</h2>
+      <p>Skripsi S1 Informatika Universitas Janabadra. Alih-alih menilai sentimen secara keseluruhan, penelitian ini memisahkan opini publik berdasarkan topik (aspek) yang dibicarakan, sehingga terlihat aspek mana yang paling banyak dipuji atau dikritik. Studi kasusnya Kementerian Keuangan di media sosial X, dan seluruh tahapan saya kerjakan sendiri.</p>
+      <div class="pd-two-col"><div class="pd-card glass"><h4>Data yang dipakai</h4><ul><li>Sekitar 29 ribu tweet berbahasa Indonesia.</li><li>18.241 data setelah duplikat dihapus (18.239 data final untuk pemodelan).</li><li>5 aspek hasil pemodelan topik LDA.</li><li>4.000 data dilabeli manual.</li></ul></div><div class="pd-card glass"><h4>Hasil utama</h4><ul><li>Akurasi terbaik 81,2% pada rasio data 80:20.</li><li>Macro F1-score 73,4%.</li><li>Tiga rasio data diuji: 80:20, 70:30, dan 60:40.</li></ul></div></div>
+      <h3 class="pd-sub">Tujuan</h3>
+      <ul><li>Mengidentifikasi aspek utama yang dibicarakan publik tentang Kementerian Keuangan.</li><li>Mengklasifikasikan sentimen (positif, negatif, netral) pada tiap aspek dengan IndoBERT.</li><li>Mengevaluasi performa model pada beberapa rasio data latih dan uji.</li></ul>
+    </div>
+    <div class="pd-section"><h2><span class="num">03</span> Peran Saya</h2>
+      <p>Skripsi ini saya kerjakan sendiri dari awal sampai akhir: pengumpulan dan pembersihan data, pemodelan topik, pelabelan, pelatihan model, hingga evaluasi dan penulisan laporan.</p>
+    </div>
+    <div class="pd-section"><h2><span class="num">04</span> Cara Kerjanya, Singkatnya</h2>
+      <div class="workflow-steps"><div class="wf-step"><div class="wf-num">1</div><div><h4>Mengumpulkan tweet</h4><p>Mengambil sekitar 29 ribu tweet berbahasa Indonesia tentang Kementerian Keuangan, lalu membuang duplikat.</p></div></div><div class="wf-step"><div class="wf-num">2</div><div><h4>Membersihkan teks</h4><p>Menghapus tautan, mention, dan simbol, lalu menyeragamkan kata agar mudah diproses komputer.</p></div></div><div class="wf-step"><div class="wf-num">3</div><div><h4>Mengelompokkan topik</h4><p>Algoritma LDA mengelompokkan tweet ke 5 topik utama, yaitu aspek yang dibahas publik.</p></div></div><div class="wf-step"><div class="wf-num">4</div><div><h4>Memberi label sentimen</h4><p>4.000 tweet saya beri label sendiri (positif, negatif, netral). Sisanya dilabeli otomatis oleh program.</p></div></div><div class="wf-step"><div class="wf-num">5</div><div><h4>Melatih model AI</h4><p>Model IndoBERT dilatih membaca pasangan aspek dan tweet, lalu menebak sentimennya.</p></div></div><div class="wf-step"><div class="wf-num">6</div><div><h4>Menguji hasil</h4><p>Model diuji pada data yang belum pernah dilihat untuk mengukur seberapa sering tebakannya benar.</p></div></div></div>
+    </div>
+    <div class="pd-divider"><span>Detail teknis untuk tim IT</span></div>
+    <div class="pd-section"><h2><span class="num">05</span> Aspek &amp; Distribusi Data</h2>
+      <p>Aspek adalah topik yang dibicarakan dalam tweet. LDA menemukan lima topik (jumlahnya dipilih dengan skor koherensi NPMI), lalu tiap topik saya beri nama berdasarkan kata-kata yang paling sering muncul.</p>
+      <h3 class="pd-sub">Seberapa sering tiap aspek dibicarakan</h3>
+      <div class="pd-bars"><div class="bar-row"><span class="bar-label">APBN</span><div class="bar-track"><i style="width:28.3%"></i></div><span class="bar-val">28,3%</span></div><div class="bar-row"><span class="bar-label">Kebijakan Fiskal</span><div class="bar-track"><i style="width:20.7%"></i></div><span class="bar-val">20,7%</span></div><div class="bar-row"><span class="bar-label">Stabilitas Makro</span><div class="bar-track"><i style="width:19.7%"></i></div><span class="bar-val">19,7%</span></div><div class="bar-row"><span class="bar-label">Pajak</span><div class="bar-track"><i style="width:19.6%"></i></div><span class="bar-val">19,6%</span></div><div class="bar-row"><span class="bar-label">Tata Kelola &amp; Transparansi</span><div class="bar-track"><i style="width:11.6%"></i></div><span class="bar-val">11,6%</span></div></div>
+      <p class="pd-caption">Persentase dari 18.239 tweet. Contoh: 28,3% tweet membahas APBN.</p>
+      <h3 class="pd-sub">Sentimen keseluruhan</h3>
+      <div class="pd-bars"><div class="bar-row"><span class="bar-label">Positif</span><div class="bar-track"><i style="width:61.8%"></i></div><span class="bar-val">61,8%</span></div><div class="bar-row"><span class="bar-label">Negatif</span><div class="bar-track"><i style="width:26.3%"></i></div><span class="bar-val">26,3%</span></div><div class="bar-row"><span class="bar-label">Netral</span><div class="bar-track"><i style="width:11.9%"></i></div><span class="bar-val">11,9%</span></div></div>
+      <h3 class="pd-sub">Sentimen di tiap aspek</h3>
+      <div class="pd-table-wrap"><table class="pd-table"><thead><tr><th>Aspek</th><th>Contoh bahasan</th><th>Porsi tweet</th><th>Positif</th><th>Negatif</th><th>Netral</th></tr></thead><tbody><tr><td><strong>APBN</strong></td><td>Anggaran negara, utang, dana</td><td>28,3%</td><td>45,5%</td><td>34,6%</td><td>19,9%</td></tr><tr><td><strong>Kebijakan Fiskal</strong></td><td>Arah kebijakan keuangan dan ekonomi pemerintah</td><td>20,7%</td><td>74,4%</td><td>20,4%</td><td>5,2%</td></tr><tr><td><strong>Stabilitas Makro</strong></td><td>Rupiah, IHSG, cukai, kondisi ekonomi</td><td>19,7%</td><td>74,6%</td><td>20,5%</td><td>4,9%</td></tr><tr><td><strong>Pajak</strong></td><td>Coretax, DJP, PPh, PPN</td><td>19,6%</td><td>57,6%</td><td>31,8%</td><td>10,6%</td></tr><tr><td><strong>Tata Kelola &amp; Transparansi</strong></td><td>Pengelolaan, pelaporan, transaksi</td><td>11,6%</td><td>64,6%</td><td>17,4%</td><td>17,9%</td></tr></tbody></table></div>
+      <p class="pd-caption">Positif, negatif, dan netral dihitung di dalam masing-masing aspek. Contoh: dari seluruh tweet tentang APBN, 34,6% bernada negatif.</p>
+    </div>
+    <div class="pd-section"><h2><span class="num">06</span> Konfigurasi Model</h2>
+      <div class="pd-table-wrap"><table class="pd-table"><thead><tr><th>Parameter</th><th>Nilai</th></tr></thead><tbody><tr><td>Model dasar</td><td>indobert-base-p1</td></tr><tr><td>Format input</td><td>Pasangan [aspek, teks]</td></tr><tr><td>Panjang maksimum</td><td>128 token</td></tr><tr><td>Batch size</td><td>16</td></tr><tr><td>Learning rate</td><td>2e-5</td></tr><tr><td>Epoch</td><td>6</td></tr><tr><td>Rasio data latih : uji</td><td>80:20, 70:30, 60:40</td></tr><tr><td>Lingkungan</td><td>Google Colab (PyTorch, Transformers)</td></tr></tbody></table></div>
+    </div>
+    <div class="pd-section"><h2><span class="num">07</span> Hasil Evaluasi</h2>
+      <div class="pd-table-wrap"><table class="pd-table"><thead><tr><th>Rasio latih:uji</th><th>Data uji</th><th>Akurasi</th><th>Presisi (macro)</th><th>Recall (macro)</th><th>F1 (macro)</th></tr></thead><tbody><tr><td><strong>80:20</strong></td><td>3.648</td><td>81,2%</td><td>74,1%</td><td>72,8%</td><td>73,4%</td></tr><tr><td><strong>70:30</strong></td><td>5.472</td><td>80,5%</td><td>73,7%</td><td>70,5%</td><td>71,9%</td></tr><tr><td><strong>60:40</strong></td><td>7.296</td><td>79,8%</td><td>72,3%</td><td>70,5%</td><td>71,3%</td></tr></tbody></table></div>
+      <p>Performa terbaik diperoleh pada rasio 80:20 dengan akurasi 81,2% dan macro F1-score 73,4%. Menambah porsi data latih cenderung meningkatkan performa model.</p>
+    </div>
+    <div class="pd-section"><h2><span class="num">08</span> Catatan &amp; Keterbatasan</h2>
+      <ul><li><strong>Akurasi lebih tinggi daripada macro F1</strong> (81,2% vs 73,4%). Selisih ini menunjukkan performa antar kelas tidak merata, kemungkinan terkait distribusi sentimen yang timpang (netral hanya 11,9%).</li><li><strong>Sebagian besar label berasal dari model:</strong> hanya 4.000 dari 18.241 data yang dilabeli manual, sisanya diprediksi dengan TF-IDF dan Logistic Regression, sehingga kualitas label ikut memengaruhi hasil. Data uji juga memuat label otomatis, jadi akurasi 81,2% belum sepenuhnya mencerminkan performa terhadap label manusia.</li><li><strong>Satu sumber data:</strong> seluruh data berasal dari media sosial X, sehingga hasilnya belum mewakili opini publik secara umum.</li></ul>
+    </div>
+    <div class="pd-section"><h2><span class="num">09</span> Teknologi</h2>
+      <div class="pd-stack"><span class="stack-chip">Python</span><span class="stack-chip">IndoBERT</span><span class="stack-chip">PyTorch</span><span class="stack-chip">Transformers</span><span class="stack-chip">scikit-learn</span><span class="stack-chip">pandas</span><span class="stack-chip">Sastrawi</span><span class="stack-chip">gensim / LDA</span><span class="stack-chip">Google Colab</span></div>
+    </div>
+    <div class="pd-section"><h2><span class="num">10</span> Istilah Teknis, Dijelaskan Sederhana</h2>
+      <dl class="pd-glossary"><div class="pd-gloss-row"><dt>NLP (Natural Language Processing)</dt><dd>Cabang AI yang membuat komputer bisa memproses bahasa manusia.</dd></div><div class="pd-gloss-row"><dt>Analisis sentimen berbasis aspek</dt><dd>Menilai opini (positif/negatif/netral) untuk tiap topik yang dibahas, bukan hanya satu nilai untuk seluruh teks.</dd></div><div class="pd-gloss-row"><dt>LDA</dt><dd>Algoritma yang mengelompokkan teks ke dalam topik secara otomatis.</dd></div><div class="pd-gloss-row"><dt>IndoBERT</dt><dd>Model AI yang sudah dilatih memahami bahasa Indonesia. Saya melatihnya lagi (fine-tuning) agar khusus menebak sentimen.</dd></div><div class="pd-gloss-row"><dt>Akurasi</dt><dd>Persentase tebakan yang benar. Akurasi 81,2% berarti sekitar 81 dari 100 data uji ditebak dengan benar.</dd></div><div class="pd-gloss-row"><dt>Macro F1-score</dt><dd>Ukuran keseimbangan performa model di semua kelas (positif, negatif, netral). Lebih ketat daripada akurasi bila jumlah tiap kelas timpang.</dd></div><div class="pd-gloss-row"><dt>Pra-pemrosesan teks</dt><dd>Membersihkan dan menyeragamkan teks mentah sebelum dipakai model.</dd></div></dl>
+    </div>
+    <div class="pd-section"><h2><span class="num">11</span> Yang Saya Pelajari</h2>
+      <ul><li>Mengelola alur data NLP yang panjang, dari data mentah media sosial sampai model yang dievaluasi.</li><li>Memilih parameter dengan dasar yang terukur, misalnya jumlah topik LDA lewat skor koherensi NPMI.</li><li>Membaca hasil evaluasi secara kritis, tidak hanya akurasi, tetapi juga presisi, recall, dan F1 per kelas.</li></ul>
+    </div>
+    <div class="pd-section pd-shots-sec"><h2><span class="num">12</span> Tangkapan Layar &amp; Dokumentasi</h2>
+      <div class="pd-shots">
+        <figure>
+          <a href="../assets/projects/sentimen-3.jpg" target="_blank"><img src="../assets/projects/sentimen-3.jpg" alt="Sentimen per Aspek"></a>
+          <figcaption><strong>Sentimen per Aspek</strong><span>APBN paling banyak dikritik (34,6% negatif). Stabilitas Makro (74,6%) dan Kebijakan Fiskal (74,4%) paling banyak mendapat sentimen positif.</span></figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/sentimen-1.jpg" target="_blank"><img src="../assets/projects/sentimen-1.jpg" alt="Matriks Konfusi (80:20)"></a>
+          <figcaption><strong>Matriks Konfusi (80:20)</strong><span>Perbandingan prediksi IndoBERT dengan label pada data uji. Kelas netral paling sulit dikenali (recall sekitar 54%).</span></figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/sentimen-4.jpg" target="_blank"><img src="../assets/projects/sentimen-4.jpg" alt="Perbandingan per Rasio"></a>
+          <figcaption><strong>Perbandingan per Rasio</strong><span>Akurasi dan macro F1-score pada rasio data 60:40, 70:30, dan 80:20.</span></figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/sentimen-2.jpg" target="_blank"><img src="../assets/projects/sentimen-2.jpg" alt="Topik Hasil LDA"></a>
+          <figcaption><strong>Topik Hasil LDA</strong><span>Kata-kata yang paling mewakili tiap topik, dasar penamaan kelima aspek.</span></figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/sentimen-5.jpg" target="_blank"><img src="../assets/projects/sentimen-5.jpg" alt="Distribusi Sentimen"></a>
+          <figcaption><strong>Distribusi Sentimen</strong><span>Jumlah data tiap sentimen: 11.273 positif, 4.802 negatif, dan 2.164 netral.</span></figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/sentimen-6.jpg" target="_blank"><img src="../assets/projects/sentimen-6.jpg" alt="Pemilihan Jumlah Topik"></a>
+          <figcaption><strong>Pemilihan Jumlah Topik</strong><span>Skor koherensi untuk 2 sampai 5 topik. Skor tertinggi (0,528) didapat pada 5 topik, sehingga dipakai lima aspek.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <nav class="pd-nav">
+    <a href="chilicare.html" class="pd-nav-card glass glass-hover">
+      <i data-lucide="arrow-left" style="width:18px;height:18px;color:var(--accent-bright);"></i>
+      <div><div class="pd-nav-label">Proyek Sebelumnya</div><h4>ChiliCare</h4></div>
+    </a>
+    <a href="blatik-sae.html" class="pd-nav-card next glass glass-hover">
+      <i data-lucide="arrow-right" style="width:18px;height:18px;color:var(--accent-bright);"></i>
+      <div><div class="pd-nav-label">Proyek Berikutnya</div><h4>Blatik Sae</h4></div>
+    </a>
+  </nav>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-bottom" style="border-top:none; padding-top:0;">
+      <p>© <span id="year">2026</span> Alif Nafiantoro. Dirancang &amp; dikembangkan oleh Alif Nafiantoro.</p>
+      <a href="../index.html#home" class="btn btn-ghost btn-sm">Kembali ke Beranda <i data-lucide="arrow-up-right" style="width:14px;height:14px;"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.js" defer></script>
+<script src="../js/script.js" defer></script>
+</body>
+</html>

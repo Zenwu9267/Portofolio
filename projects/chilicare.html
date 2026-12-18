@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ChiliCare — Detail Proyek | Alif Nafiantoro</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%230a0e1a%22/><text x=%2250%22 y=%2266%22 font-size=%2255%22 font-family=%22monospace%22 fill=%22%233B82F6%22 text-anchor=%22middle%22>A</text></svg>">
+<meta name="description" content="Sistem monitoring tanaman cabai berbasis Internet of Things (IoT) dengan ESP32, untuk memantau suhu dan kelembapan tanah secara real-time melalui dashboard web.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Inter+Tight:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+<noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+
+<div class="bg-field"></div>
+<div class="bg-grid"></div>
+
+<header class="navbar scrolled">
+  <div class="nav-inner">
+    <a href="../index.html#home" class="nav-logo"><span class="dot"></span>alif.dev</a>
+    <a href="../index.html#projects" class="btn btn-secondary btn-sm">
+      <i data-lucide="arrow-left" style="width:15px;height:15px;"></i> Kembali ke Beranda
+    </a>
+  </div>
+</header>
+
+<main>
+  <section class="pd-hero">
+    <div class="pd-breadcrumb">
+      <a href="../index.html">Beranda</a> <i data-lucide="chevron-right" style="width:13px;height:13px;"></i> <a href="../index.html#projects">Proyek</a> <i data-lucide="chevron-right" style="width:13px;height:13px;"></i> <span style="color:var(--text-secondary)">ChiliCare</span>
+    </div>
+    <div class="pd-meta-row"><span class="tag">IoT · Sistem Pakar</span><span class="tag">Tim 3 orang — Ketua Tim</span><span class="tag">Tugas UAS 2024–2025</span></div>
+    <h1 class="pd-title">ChiliCare — Sistem pakar perawatan tanaman cabai berbasis IoT</h1>
+    <p class="pd-tagline">Alat sensor dan aplikasi web yang memantau kondisi tanaman cabai secara real-time, lalu memberi saran perawatan secara otomatis.</p>
+    <div class="pd-banner glass"><i data-lucide="sprout" style="width:64px;height:64px;color:var(--accent-bright);position:relative;z-index:2;"></i><img class="cover" src="../assets/projects/chilicare-cover.jpg" alt="Tampilan proyek"></div>
+  </section>
+
+  <div class="pd-body">
+    <div class="pd-section"><h2><span class="num">01</span> Ringkasan Singkat</h2>
+      <div class="pd-brief"><div class="pd-brief-item"><span>Masalah</span><p>Menilai kondisi tanah dan tanaman cabai secara manual memakan waktu dan bergantung pada perkiraan.</p></div><div class="pd-brief-item"><span>Solusi</span><p>Sensor mengukur suhu udara dan kelembapan tanah. Datanya dikirim otomatis ke aplikasi web, yang lalu memberi saran perawatan.</p></div><div class="pd-brief-item"><span>Peran saya</span><p>Ketua tim beranggotakan 3 orang. Fokus saya pada tampilan web (front-end) dan desain basis data, serta ikut andil pada back-end, autentikasi, alat, dan metode sistem pakar.</p></div><div class="pd-brief-item"><span>Hasil</span><p>Aplikasi web yang menampilkan suhu dan kelembapan tanah, mengelompokkan kondisi tanah (baik, kurang baik, atau tidak baik), lalu memberi rekomendasi perawatan.</p></div></div>
+      <h3 class="pd-sub">Kemampuan yang ditunjukkan proyek ini</h3>
+      <div class="pd-stack"><span class="stack-chip">Internet of Things (IoT)</span><span class="stack-chip">Front-end web</span><span class="stack-chip">Pemrograman C++ &amp; PHP</span><span class="stack-chip">Sistem pakar</span><span class="stack-chip">Basis data</span><span class="stack-chip">Kepemimpinan tim</span></div>
+    </div>
+    <div class="pd-section"><h2><span class="num">02</span> Gambaran Umum &amp; Tujuan</h2>
+      <p>ChiliCare dikembangkan sebagai tugas UAS mata kuliah Sistem Pakar dengan memanfaatkan IoT. Sistem ini memantau kondisi tanaman cabai lewat sensor dan memberi saran perawatan, sehingga kondisi tanah tidak perlu dinilai secara manual. Proyek dikerjakan tim tiga mahasiswa, dan saya sebagai ketua tim. Data dikumpulkan lewat observasi lahan dan wawancara dengan petani cabai, sedangkan gejala, bobot, dan aturan sistem divalidasi oleh pakar.</p>
+      <div class="pd-two-col"><div class="pd-card glass"><h4>Alat (perangkat keras)</h4><ul><li>ESP32 sebagai pengendali.</li><li>Dua sensor: suhu udara DHT11 dan kelembapan tanah (soil moisture).</li><li>Mengirim data lewat WiFi setiap 20 detik.</li></ul></div><div class="pd-card glass"><h4>Aplikasi web</h4><ul><li>Dashboard monitoring real-time, diperbarui tiap 1,5 detik.</li><li>Login pengguna dan admin.</li><li>Rekomendasi perawatan dengan Case-Based Reasoning.</li><li>Pengelolaan rule base dan bobot gejala.</li></ul></div></div>
+      <h3 class="pd-sub">Tujuan</h3>
+      <ul><li>Memantau suhu udara dan kelembapan tanah cabai secara real-time.</li><li>Memberi rekomendasi perawatan berdasarkan kondisi sensor terbaru.</li><li>Membantu petani merawat tanaman cabai dengan lebih efisien.</li></ul>
+    </div>
+    <div class="pd-section"><h2><span class="num">03</span> Peran Saya</h2>
+      <p>Sebagai <strong>ketua tim</strong> yang beranggotakan tiga mahasiswa, saya mengerjakan proyek ini bersama dua rekan. Bagian saya:</p>
+      <ul><li><strong>Front-end:</strong> merancang antarmuka, membangun halaman web dengan HTML, CSS, dan JavaScript, serta menghubungkannya dengan back-end.</li><li><strong>Basis data:</strong> mendesain skema database MySQL dan relasi antar tabel.</li><li><strong>Back-end &amp; autentikasi:</strong> ikut mengerjakan sebagian bersama rekan tim.</li><li><strong>Alat &amp; sistem pakar:</strong> ikut terlibat pada rangkaian dan program ESP32 serta penerapan Case-Based Reasoning.</li></ul>
+      
+    </div>
+    <div class="pd-section"><h2><span class="num">04</span> Cara Kerjanya, Singkatnya</h2>
+      <div class="workflow-steps"><div class="wf-step"><div class="wf-num">1</div><div><h4>Sensor mengukur</h4><p>Dua sensor membaca suhu udara dan kelembapan tanah.</p></div></div><div class="wf-step"><div class="wf-num">2</div><div><h4>Alat mengirim data</h4><p>Papan ESP32 mengirim hasil pembacaan ke server lewat WiFi setiap 20 detik.</p></div></div><div class="wf-step"><div class="wf-num">3</div><div><h4>Angka menjadi kondisi</h4><p>Server mengubah angka menjadi kondisi yang mudah dipahami: rendah, sedang, atau optimal.</p></div></div><div class="wf-step"><div class="wf-num">4</div><div><h4>Dicocokkan dengan kasus</h4><p>Sistem membandingkan kondisi tanaman dengan kasus yang sudah tersimpan dan memilih yang paling mirip.</p></div></div><div class="wf-step"><div class="wf-num">5</div><div><h4>Saran tampil di dashboard</h4><p>Dashboard menampilkan data terbaru dan saran perawatan dari kasus yang paling mirip.</p></div></div></div>
+    </div>
+    <div class="pd-divider"><span>Detail teknis untuk tim IT</span></div>
+    <div class="pd-section"><h2><span class="num">05</span> Arsitektur Sistem</h2>
+      <div class="pd-flow"><div class="pd-flow-node"><strong>Sensor</strong><span>DHT11 · soil moisture</span></div><div class="pd-flow-arrow" aria-hidden="true">→</div><div class="pd-flow-node"><strong>ESP32</strong><span>Firmware C++</span></div><div class="pd-flow-arrow" aria-hidden="true">→</div><div class="pd-flow-node"><strong>Server</strong><span>PHP + MySQL</span></div><div class="pd-flow-arrow" aria-hidden="true">→</div><div class="pd-flow-node"><strong>Mesin CBR</strong><span>Similarity berbobot</span></div><div class="pd-flow-arrow" aria-hidden="true">→</div><div class="pd-flow-node"><strong>Dashboard</strong><span>Web real-time</span></div></div>
+      <p class="pd-caption">ESP32 mengirim data lewat WiFi dengan HTTP GET. Server menyimpannya ke MySQL, mengolahnya menjadi gejala, lalu mesin CBR memilih kasus paling mirip untuk ditampilkan di dashboard.</p>
+    </div>
+    <div class="pd-section"><h2><span class="num">06</span> Rangkaian Perangkat Keras</h2>
+      <p>Alat terdiri dari satu papan ESP32 dan dua sensor. Masing-masing sensor terhubung ke satu pin di ESP32.</p>
+      <div class="pd-table-wrap"><table class="pd-table"><thead><tr><th>Sensor</th><th>Yang diukur</th><th>Terhubung ke</th><th>Hasil bacaan</th></tr></thead><tbody><tr><td><strong>DHT11</strong></td><td>Suhu udara di sekitar tanaman</td><td>GPIO 4</td><td>Derajat Celsius (°C)</td></tr><tr><td><strong>Soil moisture</strong></td><td>Kelembapan tanah</td><td>GPIO 34 (analog)</td><td>Persen: 0% kering, 100% basah</td></tr></tbody></table></div>
+    </div>
+    <div class="pd-section"><h2><span class="num">07</span> Firmware ESP32</h2>
+      <p>Firmware adalah program di dalam ESP32. Urutan kerjanya:</p>
+      <ul><li><strong>Menyambung ke WiFi</strong> dengan IP statis. Program mencoba hingga 20 kali dan berhenti jika tetap gagal.</li><li><strong>Membaca kedua sensor</strong> setiap 20 detik. Jadwalnya diatur dengan <code>millis()</code>.</li><li><strong>Memeriksa bacaan suhu.</strong> Jika DHT11 gagal membaca, data pada putaran itu tidak dikirim.</li><li><strong>Mengirim data ke server</strong> lewat HTTP GET ke <code>kirimdata.php</code>, berisi <code>suhu</code> dan <code>kelembaban</code>.</li><li><strong>Menampilkan status</strong> di Serial Monitor untuk pengecekan: koneksi, nilai sensor, dan respons server.</li></ul>
+      <p class="pd-caption">Potongan kode: membaca kelembapan tanah, lalu mengirim data tiap 20 detik.</p>
+      <pre class="pd-code" data-lang="C++ (Arduino)"><code>int readSoilMoisture() {
+  soilMoistureValue = analogRead(SensorPin);               // 0..4095 (ADC 12-bit)
+  soilmoisturepercent = map(soilMoistureValue, 4095, 0, 0, 100);
+  return soilmoisturepercent;                              // kering = 0%, basah = 100%
+}</code></pre>
+      <pre class="pd-code" data-lang="C++ (Arduino)"><code>if (currentTime - lastSendTime &gt;= sendInterval) {   // 20.000 ms, tanpa delay()
+  lastSendTime = currentTime;
+
+  float suhu = dht.readTemperature();
+  if (isnan(suhu)) {                                // lewati bila sensor gagal baca
+    Serial.println(&quot;Gagal membaca data dari sensor DHT11.&quot;);
+    return;
+  }
+  int kelembaban  = readSoilMoisture();
+  sendDataToServer(suhu, kelembaban);               // HTTP GET ke kirimdata.php
+}</code></pre>
+      <p class="pd-caption">Kredensial WiFi pada berkas contoh sudah diganti placeholder.</p>
+      <div class="pd-links" style="margin-top:6px;"><a href="../assets/Suhu-aman.ino" download class="btn btn-secondary btn-sm"><i data-lucide="download" style="width:15px;height:15px;"></i> Unduh firmware (.ino)</a></div>
+    </div>
+    <div class="pd-section"><h2><span class="num">08</span> Mengapa Case-Based Reasoning?</h2>
+      <p>Saran perawatan cabai bergantung pada pengetahuan pakar. Dengan CBR, pengetahuan itu disimpan sebagai contoh kasus, yaitu kondisi tanah beserta cara merawatnya. Saat ada data baru, sistem tinggal mencari kasus yang paling mirip dan memakai sarannya.</p>
+      <ul><li><strong>Ada tiga kasus:</strong> tanah yang baik, kurang baik, dan tidak baik untuk cabai. Masing-masing punya saran perawatan sendiri.</li><li><strong>Kondisi dipecah menjadi gejala,</strong> misalnya suhu optimal atau kelembapan tanah rendah. Tiap gejala punya bobot 3 atau 5: makin besar bobotnya, makin besar pengaruhnya.</li><li><strong>Sistem menghitung kemiripan (similarity)</strong> antara kondisi saat ini dan tiap kasus. Kasus dengan nilai tertinggi yang dipilih, lalu sarannya ditampilkan.</li><li><strong>Aturan dan bobot bisa diatur admin</strong> lewat website.</li></ul>
+    </div>
+    <div class="pd-section"><h2><span class="num">09</span> Teknologi</h2>
+      <div class="pd-stack"><span class="stack-chip">ESP32</span><span class="stack-chip">Arduino (C++)</span><span class="stack-chip">DHT11</span><span class="stack-chip">Sensor kelembapan tanah</span><span class="stack-chip">PHP</span><span class="stack-chip">MySQL</span><span class="stack-chip">JavaScript / jQuery</span><span class="stack-chip">Bootstrap</span><span class="stack-chip">HTML</span><span class="stack-chip">CSS</span></div>
+    </div>
+    <div class="pd-section"><h2><span class="num">10</span> Istilah Teknis, Dijelaskan Sederhana</h2>
+      <dl class="pd-glossary"><div class="pd-gloss-row"><dt>IoT (Internet of Things)</dt><dd>Perangkat fisik, seperti sensor, yang terhubung ke internet atau jaringan untuk mengirim data.</dd></div><div class="pd-gloss-row"><dt>ESP32</dt><dd>Papan mikrokontroler kecil yang membaca sensor dan mengirim datanya lewat WiFi.</dd></div><div class="pd-gloss-row"><dt>Firmware</dt><dd>Program yang berjalan langsung di dalam alat (di sini, di ESP32).</dd></div><div class="pd-gloss-row"><dt>Sistem pakar</dt><dd>Program yang meniru cara pakar mengambil keputusan, di sini untuk memberi saran perawatan tanaman cabai.</dd></div><div class="pd-gloss-row"><dt>Case-Based Reasoning (CBR)</dt><dd>Metode yang menyelesaikan masalah baru dengan mencari kasus lama yang paling mirip, lalu memakai solusinya.</dd></div><div class="pd-gloss-row"><dt>Similarity (kemiripan)</dt><dd>Angka yang menunjukkan seberapa mirip kondisi tanaman dengan suatu kasus. Gejala yang lebih penting diberi bobot lebih besar.</dd></div><div class="pd-gloss-row"><dt>Rule base</dt><dd>Kumpulan aturan dan kasus yang menjadi dasar pengetahuan sistem.</dd></div></dl>
+    </div>
+    <div class="pd-section"><h2><span class="num">11</span> Yang Saya Pelajari</h2>
+      <ul><li>Menghubungkan perangkat keras dan perangkat lunak: dari pembacaan sensor, konversi nilai, sampai tampil di web.</li><li>Memahami cara kerja firmware ESP32: batas percobaan koneksi WiFi, validasi pembacaan suhu, dan pengiriman data berkala dengan <code>millis()</code>.</li><li>Bekerja dalam tim kecil: menyatukan front-end, back-end, basis data, dan alat menjadi satu sistem.</li></ul>
+    </div>
+    <div class="pd-section pd-shots-sec"><h2><span class="num">12</span> Tangkapan Layar &amp; Dokumentasi</h2>
+      <div class="pd-shots">
+        <figure>
+          <a href="../assets/projects/chilicare-1.jpg" target="_blank"><img src="../assets/projects/chilicare-1.jpg" alt="Rangkaian Alat"></a>
+          <figcaption><strong>Rangkaian Alat</strong><span>ESP32 di breadboard yang terhubung dengan sensor kelembapan tanah dan sensor suhu DHT11.</span></figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/chilicare-5.jpg" target="_blank"><img src="../assets/projects/chilicare-5.jpg" alt="Halaman Beranda"></a>
+          <figcaption><strong>Halaman Beranda</strong><span>Halaman utama website ChiliCare yang memperkenalkan tanaman cabai dan fungsi sistem.</span></figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/chilicare-2.jpg" target="_blank"><img src="../assets/projects/chilicare-2.jpg" alt="Monitoring &amp; Rekomendasi"></a>
+          <figcaption><strong>Monitoring &amp; Rekomendasi</strong><span>Data suhu dan kelembapan tanah beserta hasil perhitungan: nilai similarity dan solusi perawatan.</span></figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/chilicare-4.jpg" target="_blank"><img src="../assets/projects/chilicare-4.jpg" alt="Admin: Bobot Gejala"></a>
+          <figcaption><strong>Admin: Bobot Gejala</strong><span>Halaman admin untuk mengelola gejala beserta bobot yang dipakai dalam perhitungan similarity.</span></figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/chilicare-6.jpg" target="_blank"><img src="../assets/projects/chilicare-6.jpg" alt="Lahan Cabai"></a>
+          <figcaption><strong>Lahan Cabai</strong><span>Lahan tanaman cabai yang dikunjungi saat observasi.</span></figcaption>
+        </figure>
+        <figure>
+          <a href="../assets/projects/chilicare-8.jpg" target="_blank"><img src="../assets/projects/chilicare-8.jpg" alt="Gejala pada Buah Cabai"></a>
+          <figcaption><strong>Gejala pada Buah Cabai</strong><span>Buah cabai bergejala penyakit yang ditemukan saat observasi.</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <nav class="pd-nav">
+    <a href="blatik-sae.html" class="pd-nav-card glass glass-hover">
+      <i data-lucide="arrow-left" style="width:18px;height:18px;color:var(--accent-bright);"></i>
+      <div><div class="pd-nav-label">Proyek Sebelumnya</div><h4>Blatik Sae</h4></div>
+    </a>
+    <a href="sentiment-analysis.html" class="pd-nav-card next glass glass-hover">
+      <i data-lucide="arrow-right" style="width:18px;height:18px;color:var(--accent-bright);"></i>
+      <div><div class="pd-nav-label">Proyek Berikutnya</div><h4>Analisis Sentimen IndoBERT</h4></div>
+    </a>
+  </nav>
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-bottom" style="border-top:none; padding-top:0;">
+      <p>© <span id="year">2026</span> Alif Nafiantoro. Dirancang &amp; dikembangkan oleh Alif Nafiantoro.</p>
+      <a href="../index.html#home" class="btn btn-ghost btn-sm">Kembali ke Beranda <i data-lucide="arrow-up-right" style="width:14px;height:14px;"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.js" defer></script>
+<script src="../js/script.js" defer></script>
+</body>
+</html>
